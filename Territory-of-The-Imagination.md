@@ -7,7 +7,8 @@ Febrero: presentación de documental
   
   
 ### Partes del proyecto para desarrollo:  
-- laser de potencia
-- circuito de transmisión y recepción
-- mecánicas
-- narrativas
+laser de potencia  
+circuito de transmisión y recepción  
+mecánicas  
+narrativas  
+  
