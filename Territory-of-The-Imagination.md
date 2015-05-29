@@ -7,7 +7,7 @@ Febrero: presentación de documental
   
   
 ### Partes del proyecto para desarrollo:  
-Laser de Potencia  
+[Laser de Potencia](Laser-de-Potencia)  
 Circuito de Transmisión y Recepción  
 Mecánicas  
 Narrativas  
