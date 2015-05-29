@@ -1,4 +1,4 @@
-# Fechas:  
+## Fechas:  
 Agosto: visita de producción  
 Finales de Octubre: montaje  
 Noviembre: residencia en ElP/CJ  
