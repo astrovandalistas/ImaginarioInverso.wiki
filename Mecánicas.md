@@ -8,6 +8,6 @@
 ![](http://cdn.active-robots.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/w/o/worm-gearbox-bracket.jpg)  
 [worm gear box](http://cdn.active-robots.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/w/o/worm-gearbox-bracket.jpg)  
 
-![](https://www.servocity.com/html/vertical_shaft_worm_drive_gear.html)  
+[worm gear boxes](https://www.servocity.com/html/vertical_shaft_worm_drive_gear.html)  
 
   
